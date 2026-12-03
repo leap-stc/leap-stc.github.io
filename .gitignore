@@ -56,3 +56,6 @@ book/_build/
 .vscode/settings.json
 
 uv.lock
+
+# macOS
+.DS_Store
